@@ -27,7 +27,11 @@ Connect to that AP and after a successfull connection, open a browser to locatio
 Enter the GoPro SSID and password to the field and save. After a restart of the ESP8266 it will permanently try to connect to a GoPro with the specified SSID/password combination.
 
 **LEDS**
-The RGB led will indicate the status of the program, look in the mav2gopro.ino header for the explanation
+The RGB led will indicate the status of the program, look in the mav2gopro.ino header for the explanation.
+The RGB led will flash in the ritme of the received (from the flightcontroller) heartbeat OR every 2.5s.
+It is usual that a flightcontroller will send out a heartbeat with 1hz. 
 
-The mavlink protocol that needs to run on the flightcontroller will be explained on page:....
+**DEBUG**
+If compiled with the #define SERDB statement, a lot of debug information will be outputted to the TX1 port @115200bps.
 
+The mavlink protocol that needs to run on the flight controller will be explained on page: [mavlink protocol]
