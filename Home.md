@@ -34,4 +34,4 @@ It is usual that a flightcontroller will send out a heartbeat with 1hz.
 **DEBUG**
 If compiled with the #define SERDB statement, a lot of debug information will be outputted to the TX1 port @115200bps.
 
-The mavlink protocol that needs to run on the flight controller will be explained on page: [mavlink protocol]
+The mavlink protocol that needs to run on the flight controller will be explained on page: [mavlink protocol](https://github.com/joebarteam/mav2gopro/wiki/mavlink)
